@@ -199,3 +199,4 @@ GitHub runs the **Linux container** workflow in response to these events. Its tr
 | Container exits or stays unhealthy | Run `docker logs NAME` and `docker inspect --format '{{json .State.Health}}' NAME`, substituting the container name. |
 | GHCR reports `denied` | For a pull, check the account's package access and token scope. For a workflow push, check the publish job's package permission and the repository's write access under the package's **Manage Actions access** settings. |
 | Pull reports `manifest unknown` | Check that the publish job succeeded and use the full `sha-…` tag from its run. A short SHA, `latest`, or the GitHub release name does not identify an image published by this workflow. |
+
