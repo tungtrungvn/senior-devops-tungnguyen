@@ -1,0 +1,9 @@
+# Only the Linux host and shared C# build inputs belong in the context.
+# The container receives its Wawi connection string at runtime.
+**
+!app/src/JtlDemo.Linux/JtlDemo.Rest.Host.Linux/*.csproj
+!app/src/JtlDemo.Linux/JtlDemo.Rest.Host.Linux/**/*.cs
+!app/src/JtlDemo.Shared/**/*.csproj
+!app/src/JtlDemo.Shared/**/*.cs
+**/bin
+**/obj
